@@ -1,0 +1,18 @@
+{
+  "slug": "tiktok-reklam-butcesi-2026",
+  "slaytlar": [
+    {"tip": "kapak", "etiket": "Rehber", "beyaz": "TikTok reklamına", "yesil": "ne kadar ayırmalı?", "alt": "Alt sınırdan aylık plana 5 adım."},
+    {"tip": "rakam", "rakam": "51,5 M", "baslik": "TikTok'un Türkiye'deki yetişkin erişimi", "metin": "18 yaş üstü reklam erişimi bir yılda %14,8 arttı.", "kaynak": "DataReportal, Ekim 2026"},
+    {"tip": "rakam", "rakam": "20 $", "baslik": "reklam grubu için günlük alt sınır", "metin": "Kampanya bütçesi ise 50 doların üzerinde olmalı.", "kaynak": "TikTok Business Help Center, Temmuz 2026"},
+    {"tip": "madde", "no": "5x", "baslik": "Bütçe = hedef maliyet × 5", "metin": "TikTok, reklam grubu bütçesinin hedef maliyetin en az 5 katı olmasını öneriyor."},
+    {"tip": "liste", "baslik": "5 adımda aylık bütçe", "maddeler": ["Tek bir hedef seçin", "Hedef maliyetinizi bulun", "Günlük bütçe = maliyet × 5", "2-4 hafta test edin", "Kurallara uyarak büyütün"]},
+    {"tip": "liste", "baslik": "Bütçe artırma kuralları", "maddeler": ["Öğrenmede en fazla +%40", "Öğrenme sonrası en fazla +%30", "2 günden sık değiştirmeyin", "3 gün ya da 50 dönüşüm bekleyin"]},
+    {"tip": "liste", "baslik": "Sık yapılan hatalar", "maddeler": ["Alt sınırı hedef sanmak", "Tek videoyla başlamak", "Bütçeyi bir anda katlamak", "Her gün ayar değiştirmek", "Piksel kurmamak"]},
+    {"tip": "cta", "baslik": "Hesabın tamamı blogumuzda", "metin": "Örnek hesap ve sektörlere göre öneriler:"}
+  ],
+  "instagram": {
+    "aciklama": "TikTok reklamı günlük 20 dolarla açılır. Ama sonuç almak için gereken tutar bu değil. 🎯\n\nTikTok'un Türkiye'deki yetişkin reklam erişimi bir yılda %14,8 artarak 51,5 milyona ulaştı. Doğru bütçeyi alt sınır değil, bir sonuç için ödeyebileceğiniz hedef maliyet belirliyor.\n\nKaydırın, bütçeyi 5 adımda nasıl hesaplayacağınızı ve artırırken nelere dikkat edeceğinizi görün. Örnek hesap ve sektör önerileriyle yazının tamamı blogumuzda: movetosocial.com.tr/blog\n\nKaydedin, ilk TikTok kampanyanızı açarken lazım olacak.",
+    "hashtag": ["#tiktokreklam", "#tiktokads", "#dijitalpazarlama", "#reklambütçesi", "#movetosocial"]
+  },
+  "linkedin": "\"TikTok reklamına ne kadar ayırmalıyız?\" sorusunun iki cevabı var: platformun alt sınırı ve işletmenin gerçek ihtiyacı.\n\nDataReportal'ın Ekim 2026 verisine göre TikTok'un Türkiye'deki 18 yaş üstü reklam erişimi bir yılda %14,8 artarak 51,5 milyona ulaştı. Aynı dönemde Instagram'ın erişimi %3,3 geriledi.\n\nTikTok'un kendi yardım sayfalarına göre bütçe planlarken:\n\n• Reklam grubu günlük bütçesi 20 doların, kampanya bütçesi 50 doların üzerinde olmalı.\n• Reklam grubu bütçesi, hedef sonuç maliyetinin en az 5 katını karşılamalı.\n• Bütçe bir seferde öğrenme aşamasında en fazla %40, sonrasında en fazla %30 artırılmalı.\n• Değişiklikler iki günden sık yapılmamalı; yeni ayar için en az 3 gün ya da 50 dönüşüm beklenmeli.\n• Her reklam grubunda 2-3 farklı video bulunmalı.\n\nÇıkarım: Alt sınır reklamı yayına sokar, sonucu getiren ise hedef maliyete göre kurulan hesap ve video çeşitliliğidir.\n\nÖrnek hesap ve sektörlere göre öneriler:\n{link}\n\n#dijitalpazarlama #tiktokads #kobi"
+}

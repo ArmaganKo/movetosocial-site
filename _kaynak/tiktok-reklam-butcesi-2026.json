@@ -1,0 +1,32 @@
+{
+  "slug": "tiktok-reklam-butcesi-2026",
+  "baslik": "TikTok Reklam Bütçesi 2026: Günlük 20 Dolardan 5 Adım",
+  "aciklama": "TikTok reklam bütçesi 2026: alt sınır günlük 20 dolar, ama doğru tutarı hedef maliyetiniz belirler. 5 adımda aylık plan, artış kuralları ve Türkiye erişim verileri.",
+  "ozet": "TikTok reklam bütçesinin alt sınırı reklam grubu başına günlük 20 dolar, kampanya başına 50 dolar. Ancak doğru tutarı bu sınır değil, hedef sonuç maliyetiniz belirler: TikTok, reklam grubu bütçesinin hedef maliyetin en az 5 katı olmasını öneriyor. Bütçeyi bir seferde en fazla yüzde 30-40 artırın, iki günden sık değiştirmeyin. TikTok'un Türkiye'deki yetişkin reklam erişimi bir yılda yüzde 14,8 artarak 51,5 milyona ulaştı.",
+  "kart": "TikTok reklamına ayda ne kadar ayırmalı? Resmi alt sınırlar, hedef maliyete göre 5 adımda bütçe hesabı, artırma kuralları ve sektör örnekleri.",
+  "kategori": "Rehber",
+  "etiketler": ["TikTok reklam bütçesi", "TikTok reklamı", "TikTok Ads", "reklam bütçesi", "dijital reklam", "sosyal medya reklamı", "kısa video"],
+  "tarih": "2026-11-30",
+  "kapak": {"beyaz": "TikTok Reklam", "yesil": "Bütçesi: 5 Adım"},
+  "alt": [
+    "TikTok reklam bütçesi 2026 blog kapağı, günlük 20 dolar alt sınırdan 5 adımda aylık plan rehberi, Move to Social logolu",
+    "TikTok Ads bütçe planlama rehberi 2026, Türkiye TikTok reklam erişimi ve bütçe artırma kuralları kapak görseli"
+  ],
+  "ilgili": ["instagram-reklam-butcesi-2026", "turkiye-sosyal-medya-istatistikleri-2026", "sosyal-medya-ajansi-secerken-10-soru-2026"],
+  "cta": {
+    "baslik": "TikTok bütçenizi birlikte planlayalım",
+    "metin": "Hedef maliyet hesabından kısa video üretimine ve reklam yönetimine kadar neler yapabileceğimizi WhatsApp'tan konuşalım."
+  },
+  "sss": [
+    {"s": "TikTok reklamı için en az ne kadar bütçe gerekir?", "c": "TikTok Reklam Yöneticisi yardım sayfalarına göre kampanya bütçesi 50 doların, reklam grubu günlük bütçesi 20 doların üzerinde olmalı. Ömür boyu bütçede reklam grubu alt sınırı, gün sayısı çarpı 20 dolar olarak hesaplanır; 31 günlük bir reklam grubu için 620 dolar."},
+    {"s": "TikTok reklam bütçesi nasıl hesaplanır?", "c": "Önce bir satış, mesaj ya da form için ödeyebileceğiniz hedef maliyeti kâr marjınıza göre belirleyin. TikTok, reklam grubu bütçesinin bu hedef maliyetin en az 5 katı olmasını öneriyor. Günlük tutarı 30 ile çarparak aylık bütçeye ulaşır, ilk 2-4 haftayı test olarak kullanırsınız."},
+    {"s": "TikTok reklam bütçesi ne sıklıkla artırılmalı?", "c": "TikTok, öğrenme aşamasındaki kampanyada bütçeyi bir seferde en fazla yüzde 40, öğrenme aşamasından çıkmış kampanyada en fazla yüzde 30 artırmayı ve iki günden daha sık değişiklik yapmamayı öneriyor."}
+  ],
+  "kaynaklar": [
+    {"ad": "TikTok Business Help Center — About Budget (Temmuz 2026)", "url": "https://ads.tiktok.com/resources/help/article/budget?lang=en"},
+    {"ad": "TikTok Business Help Center — Budget and Bidding FAQs (Ağustos 2026)", "url": "https://ads.tiktok.com/resources/help/article/budget-and-bidding-faq"},
+    {"ad": "TikTok Business Help Center — How to set up Campaign Budget Optimization (Ağustos 2026)", "url": "https://ads.tiktok.com/resources/help/article/campaign-budget-optimization"},
+    {"ad": "DataReportal — Digital 2027: Turkey (5 Kasım 2026)", "url": "https://datareportal.com/reports/digital-2027-turkey"},
+    {"ad": "Deloitte / RD, RVD, IAB Türkiye — Türkiye'de Tahmini Medya ve Reklam Yatırımları 2024 Raporu (Nisan 2025)", "url": "https://iabtr.org/wp-content/uploads/2025/04/Medya-ve-Reklam-Yatirimlari-2024_compressed-1.pdf"}
+  ]
+}
