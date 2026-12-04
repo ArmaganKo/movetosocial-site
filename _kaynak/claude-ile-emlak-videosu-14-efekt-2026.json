@@ -1,0 +1,71 @@
+{
+  "slug": "claude-ile-emlak-videosu-14-efekt-2026",
+  "baslik": "Claude ile Emlak Videosu: İlanlara 14 Hazır Efekt 2026",
+  "aciklama": "Claude ile emlak videosu tek komutla hazır: fiyat sayacı, konum haritası, kat planı ve 11 efekt daha. Ücretsiz skill paketi, PDF rehber ve kurulum adımları.",
+  "ozet": "Claude ile emlak videosu hazırlamak için Emlak Video Stüdyosu skill'i Claude Code'a kurulur, ilan görüntüleri bir klasöre konur ve /emlak-video-studyosu yazılır. Claude ilan bilgilerini sorar, plan çıkarır, onayla fiyat sayacı, konum haritası, mesafe listesi, kat planı, mimari çizim ve 9 efekt daha ekleyip dikey MP4 verir. Paket ve PDF rehber ücretsiz; Claude Code için Claude Pro ya da Max aboneliği gerekir.",
+  "kart": "Fiyat sayacından kat planına, ilan videolarına tek komutla eklenen 14 Claude efekti, ücretsiz skill paketi ve PDF rehber.",
+  "kategori": "Yapay Zekâ",
+  "etiketler": [
+    "Claude",
+    "emlak videosu",
+    "ilan videosu",
+    "Reels",
+    "yapay zekâ",
+    "video efekti",
+    "gayrimenkul pazarlama"
+  ],
+  "tarih": "2026-12-05",
+  "kapak": {
+    "beyaz": "Claude ile Emlak",
+    "yesil": "Videosu: 14 Efekt"
+  },
+  "alt": [
+    "Claude ile emlak videosu: ilanlara 14 hazır efekt 2026 blog kapağı, Move to Social logolu yeşil tasarım",
+    "Yapay zekâ ile emlak ilan videosuna fiyat sayacı ve konum haritası ekleme rehberi kapak görseli"
+  ],
+  "ilgili": [
+    "claude-ile-video-efekti-10-efekt-2026",
+    "claude-ile-video-kurgusu-7-adim-2026",
+    "claude-skill-nedir-reels-6-komut-2026"
+  ],
+  "cta": {
+    "baslik": "İlan videolarınızı biz hazırlayalım mı?",
+    "metin": "Portföy videolarınızı bu efektlerle, ofisinizin renkleri ve diliyle hazırlayalım. Çekim, kurgu ve paylaşım planını WhatsApp'tan konuşalım."
+  },
+  "sss": [
+    {
+      "s": "Claude ile emlak videosu yapmak ücretsiz mi?",
+      "c": "Emlak Video Stüdyosu skill paketi ve PDF rehber ücretsizdir. Paketi çalıştıran Claude Code ise Claude'un ücretli Pro ve Max planlarına dahildir. Node.js ücretsizdir; Remotion bireyler ve en fazla 3 kişilik ekipler için ücretsiz, 4 ve üzeri kişilik şirketler için lisanslıdır."
+    },
+    {
+      "s": "Sadece fotoğraflarla ilan videosu yapılabilir mi?",
+      "c": "Evet. Sinematik yaklaşma efekti her fotoğrafı yavaş zoom ve kaydırmayla iki buçuk saniyelik bir sahneye çevirir. Sekiz on fotoğraf, fiyat sayacı ve kapanış kartıyla 20-25 saniyelik bir video çıkar."
+    },
+    {
+      "s": "Konum haritası için Google Maps görüntüsü gerekir mi?",
+      "c": "Gerekmez. Paket lisans gerektirmeyen stilize bir harita çizer. Gerçek bir harita ekran görüntüsü kullanmak isterseniz sağlayıcının kullanım koşullarını kontrol etmeniz gerekir."
+    },
+    {
+      "s": "Videodaki rakamları Claude mı belirliyor?",
+      "c": "Hayır. Fiyat, metrekare, oda sayısı ve mesafeleri siz verirsiniz. Skill rakam uydurmaz; eksik bilgiyi sorar ya da o efekti kullanmaz."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Claude Yardım Merkezi — Use Claude Code with your Pro or Max plan",
+      "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan"
+    },
+    {
+      "ad": "Anthropic — Claude Code belgeleri: Skills",
+      "url": "https://code.claude.com/docs/en/skills"
+    },
+    {
+      "ad": "Remotion — Agent Skills belgeleri",
+      "url": "https://www.remotion.dev/docs/ai/skills"
+    },
+    {
+      "ad": "Remotion — Lisans ve fiyatlandırma",
+      "url": "https://www.remotion.dev/docs/license/pricing"
+    }
+  ]
+}

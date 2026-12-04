@@ -1,0 +1,17 @@
+{
+  "slug": "claude-ile-emlak-videosu-14-efekt-2026",
+  "slaytlar": [
+    {"tip": "kapak", "etiket": "Yapay Zekâ", "beyaz": "İlan videonuza", "yesil": "14 hazır efekt", "alt": "Claude ile emlak videosu: tek komut, ücretsiz paket"},
+    {"tip": "madde", "no": "01", "baslik": "Videoyu siz çekin", "metin": "İlan videonuzu ya da 8-10 fotoğrafı bir klasöre koyun. Telefon çekimi yeterli."},
+    {"tip": "madde", "no": "02", "baslik": "Tek komut yazın", "metin": "Claude Code'da /emlak-video-studyosu yazın. Claude fiyatı, m²'yi, konumu sorar ve plan çıkarır."},
+    {"tip": "liste", "baslik": "İçindeki efektlerden 6'sı", "maddeler": ["Fiyat sayacı", "Konum haritası", "Mesafe listesi", "Kat planı çizimi", "Mimari çizimden gerçeğe", "Kapanış kartı"]},
+    {"tip": "liste", "baslik": "Hangi ilana hangisi?", "maddeler": ["Lüks konut: fiyat + harita", "Kiralık: mesafe listesi", "Arsa: harita + özellik kartı", "Sadece fotoğraf: sinematik zoom", "Yenilenmiş: öncesi / sonrası"]},
+    {"tip": "madde", "no": "03", "baslik": "Rakam uydurmaz", "metin": "Fiyat, m² ve mesafeleri siz verirsiniz. Videodaki bilgiler yayındaki ilanla aynı olmalı."},
+    {"tip": "cta", "baslik": "Paket ve PDF rehber ücretsiz", "metin": "Kurulum ve 14 efektin tamamı blogda:"}
+  ],
+  "instagram": {
+    "aciklama": "İlan videosunu çekmek kolay; zor olan, izleyiciyi tutacak hâle getirmek. 🏡\n\nFiyatın sayarak belirmesi, konumun haritada işaretlenmesi, kat planının çizgi çizgi çizilmesi... Emlak Video Stüdyosu ile bunlar Claude Code'da tek komut. Bilgileri siz veriyorsunuz, efektleri Claude ekliyor.\n\nKaydırın, nasıl çalıştığını görün. Skill paketi ve 13 sayfalık PDF rehber ücretsiz: movetosocial.com.tr/blog\n\nKaydedin, ilan videosu hazırlarken lazım olacak.",
+    "hashtag": ["#emlakvideosu", "#gayrimenkul", "#claude", "#yapayzeka", "#movetosocial"]
+  },
+  "linkedin": "Emlak ilanlarında video artık standart. Fark yaratan, videonun içindeki bilgiyi ne kadar hızlı ve net verdiği.\n\nClaude Code için Emlak Video Stüdyosu adında ücretsiz bir skill paketi hazırladık. İlan görüntülerini bir klasöre koyup tek komut yazıyorsunuz; Claude ilan bilgilerini soruyor, plan çıkarıyor ve onayla dikey bir MP4 veriyor.\n\nPaketteki 14 efektten bazıları:\n\n- Sıfırdan sayan fiyat\n- Pin düşen konum haritası\n- Dakikalarıyla mesafe listesi\n- Çizgi çizgi çizilen kat planı\n- Mimari çizimden gerçek görüntüye geçiş\n\nÇıkarım: Efektin değeri süs olmasında değil, alıcının soracağı soruyu (ne kadar, nerede, kaç metrekare) ilk 10 saniyede cevaplamasında.\n\nKurulum, hazır komutlar ve PDF rehber:\n{link}\n\n#gayrimenkul #yapayzeka #dijitalpazarlama"
+}

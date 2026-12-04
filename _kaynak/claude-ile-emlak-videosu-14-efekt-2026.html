@@ -1,0 +1,81 @@
+<p>İlan videosu çekmek artık zor değil; zor olan, o videoyu izleyiciyi tutacak hâle getirmek. Fiyatın sayarak belirmesi, konumun haritada işaretlenmesi, kat planının çizgi çizgi çizilmesi bir kurgu programında saatler alır. <strong>Claude ile emlak videosu</strong> hazırlamak ise bir komut yazıp ilan bilgilerini vermekten ibaret. Bu yazıda Instagram'da tanıttığımız Emlak Video Stüdyosu skill paketini, içindeki 14 efekti, hangi ilana hangisinin uyduğunu ve nasıl kurulduğunu anlatıyoruz.</p>
+
+<div class="note"><b>Instagram'dan mı geldiniz?</b> Videoda bahsettiğimiz skill paketi ve 13 sayfalık PDF rehber burada, ücretsiz indirebilirsiniz. Kurulumu <a href="#indir">aşağıda</a> anlattık. Paket ücretsizdir; çalıştırmak için Claude Code'un dahil olduğu bir Claude aboneliği (Pro ya da Max) gerekir. İlan videolarınızı bizim hazırlamamızı isterseniz <a class="js-wa" href="/#iletisim">WhatsApp'tan yazın</a>.<br><a class="btn b-main" href="/indir/emlak-video-studyosu-rehberi.pdf" download style="margin-top:14px">Rehberi indir (PDF, 13 sayfa)</a></div>
+
+<h2>Claude ile emlak videosu nasıl hazırlanıyor?</h2>
+
+<p>Emlak Video Stüdyosu, Claude Code için hazırladığımız bir <a href="/blog/claude-skill-nedir-reels-6-komut-2026/">Claude skill</a>'i. Skill, Claude'a bir işi nasıl yapacağını öğreten bir talimat klasörü. Bu pakette talimatların yanında 14 efektin hazır kodu da var; yani Claude efekti sıfırdan yazmıyor, denenmiş şablonları ilanınızın bilgileriyle dolduruyor.</p>
+
+<p>Akış şöyle: ilan videonuzu ya da fotoğraflarınızı bir klasöre koyuyorsunuz, Claude Code'da <code>/emlak-video-studyosu</code> yazıyorsunuz. Claude ilanın fiyatını, metrekaresini, konumunu ve yakın noktaları soruyor, saniye saniye bir plan çıkarıyor. Siz onaylayınca efektleri Remotion ile videoya ekliyor ve 1080 × 1920 dikey bir MP4 veriyor. Remotion, videoyu kodla üreten açık kaynaklı bir çatı; Claude Code gibi ajanlar için resmi bir skill paketi de yayımlıyor.</p>
+
+<p>Aşağıdaki videoda 14 efektin hepsi var. Görüntüler kurgusal bir örnek ilanla, paketin kendi şablonlarıyla üretildi.</p>
+
+<video controls playsinline muted preload="metadata" poster="/indir/emlak-video-studyosu-vitrin.jpg" style="width:100%;max-width:360px;display:block;margin:24px auto;border-radius:18px"><source src="/indir/emlak-video-studyosu-vitrin.mp4" type="video/mp4"></video>
+
+<h2>İlan videolarına 14 hazır efekt</h2>
+
+<ol class="steps">
+  <li><div><b>Kinetik başlık</b><span>"Boğaz manzaralı villa satışta" gibi bir başlık kelime kelime, yaylanarak gelir; vurgulu kelime marka renginizde. Açılışın ilk iki saniyesi için.</span></div></li>
+  <li><div><b>Fiyat sayacı</b><span>Fiyat sıfırdan hedefe sayar, Türkçe binlik ayırıcıyla yazılır, altına "Krediye uygun" gibi kısa bir not eklenir.</span></div></li>
+  <li><div><b>Özellik kartları</b><span>Metrekare, oda sayısı, manzara, otopark gibi dört bilgi cam kartlarda sırayla açılır.</span></div></li>
+  <li><div><b>Konum haritası</b><span>Stilize bir harita çizilir, pin zıplayarak düşer, semt ve ilçe adı belirir. Harita çizim olduğu için lisans gerektirmez.</span></div></li>
+  <li><div><b>Mesafe listesi</b><span>Metro, okul, hastane, AVM gibi noktalar dakikalarıyla listelenir, çubuklar dolarak gelir.</span></div></li>
+  <li><div><b>Kat planı çizimi</b><span>Duvarlar çizgi çizgi çizilir, her oda metrekaresiyle etiketlenir. Oda ölçülerini siz verirsiniz.</span></div></li>
+  <li><div><b>Mimari çizimden gerçeğe</b><span>Mavi kâğıt üzerinde bina çizgileri çizilir, sonra gerçek dış cephe görüntüsü yukarıdan aşağı taranarak belirir.</span></div></li>
+  <li><div><b>Sinematik yaklaşma</b><span>Fotoğraflara yavaş zoom, kaydırma, vinyet ve sinema şeritleri eklenir. Sadece fotoğrafı olan ilanlardan video çıkarır.</span></div></li>
+  <li><div><b>Işık süpürmesi geçişi</b><span>Salondan mutfağa geçerken ekranı çapraz bir ışık bandı süpürür.</span></div></li>
+  <li><div><b>Damga</b><span>"Yeni ilan", "Satılık" ya da "Fırsat" damgası ekrana vurur, görüntü hafifçe sarsılır.</span></div></li>
+  <li><div><b>Danışman kartı</b><span>Adınız, unvanınız ve iletişim bilginiz alt bantta soldan kayarak gelir.</span></div></li>
+  <li><div><b>Öncesi / sonrası</b><span>Ayırıcı çizgi ekranda gidip gelir: tadilat öncesi ve sonrası, boş ve dekore edilmiş oda.</span></div></li>
+  <li><div><b>Oda etiketleri</b><span>Görüntüdeki noktalara çizgiyle bağlı etiketler belirir: "Ebeveyn odası, Boğaz cepheli".</span></div></li>
+  <li><div><b>Kapanış kartı</b><span>Başlık, konum, fiyat ve nabız gibi atan "Randevu için DM" düğmesi. Videonun son iki üç saniyesi.</span></div></li>
+</ol>
+
+<h2>Hangi ilana hangi efekt uyar?</h2>
+
+<p>Bir videoya 14 efektin hepsini koymak izleyiciyi yorar. 30 saniyelik bir ilan videosunda beş altı efekt yeterli. Bizim kullandığımız sıralar:</p>
+
+<ul>
+  <li><strong>Lüks konut:</strong> damga, sinematik yaklaşma, fiyat sayacı, özellik kartları, konum haritası, kapanış kartı.</li>
+  <li><strong>Kiralık daire:</strong> kinetik başlık, oda etiketleri, mesafe listesi, kapanış kartı. Kiracı için ulaşım fiyat kadar önemli.</li>
+  <li><strong>Arsa ve arazi:</strong> konum haritasıyla başlayın; özellik kartlarında metrekare, imar durumu ve yola cephe bilgisi verin. Kat planı kullanmayın.</li>
+  <li><strong>Sadece fotoğraf varsa:</strong> sekiz on fotoğrafı sinematik yaklaşmayla iki buçuk saniyelik sahnelere çevirin, aralara ışık geçişi koyun.</li>
+  <li><strong>Yenilenmiş daire:</strong> öncesi / sonrası efektiyle üç odayı karşılaştırın, başa "Yenilendi" damgası vurun.</li>
+</ul>
+
+<p>Genel efektleri, yani konuşan kişinin arkasından geçen yazı ya da sayan rakamlar gibi her sektöre uyanları <a href="/blog/claude-ile-video-efekti-10-efekt-2026/">Claude ile video efekti</a> yazımızda anlattık. İki paketi aynı projede birlikte kullanabilirsiniz.</p>
+
+<h2>Neye ihtiyacınız var?</h2>
+
+<ul>
+  <li><strong>Claude aboneliği:</strong> Claude Code, Claude'un Pro ve Max planlarına dahil. Claude masaüstü uygulamasındaki Code sekmesinden ya da terminalden kullanılıyor.</li>
+  <li><strong>Node.js:</strong> Remotion'ın çalışması için gerekli, ücretsiz. nodejs.org'dan LTS sürümünü kurmanız yeterli.</li>
+  <li><strong>Remotion:</strong> projeyi Claude kuruyor. Remotion'ın <a href="https://www.remotion.dev/docs/license/pricing" target="_blank" rel="noopener">lisans sayfasına</a> göre bireyler ve en fazla 3 kişilik ekipler ticari kullanımda da ücretsiz yararlanabiliyor; 4 ve üzeri kişilik şirketler şirket lisansı almalı.</li>
+  <li><strong>İlan görüntüleri:</strong> telefonla çekilmiş dikey ya da yatay video veya fotoğraflar.</li>
+</ul>
+
+<h2 id="indir">Emlak video skill paketini indirin</h2>
+
+<p>Paket ve rehber ücretsiz. Rehberde kurulum adımları, 14 efektin örnek kareleri, ilan bilgi formu, altı senaryo için hazır komutlar ve sorun giderme tablosu var.</p>
+
+<p><a class="btn b-main" href="/indir/emlak-video-studyosu-rehberi.pdf" download>Rehberi indir (PDF, 13 sayfa)</a></p>
+<p>Skill'i doğrudan kurmak için: <a href="/indir/emlak-video-studyosu.zip" download>Emlak Video Stüdyosu skill paketi (ZIP)</a>.</p>
+
+<ol class="steps">
+  <li><div><b>Klasörü kopyalayın</b><span>ZIP'i açın, içindeki <code>emlak-video-studyosu</code> klasörünü bilgisayarınızdaki <code style="word-break:break-all">.claude/skills/</code> klasörüne kopyalayın. Windows'ta yol <code style="word-break:break-all">C:\Users\adınız\.claude\skills\</code>, Mac'te <code>~/.claude/skills/</code>.</span></div></li>
+  <li><div><b>İlan klasörü açın</b><span>İlan videonuzu ya da fotoğraflarınızı yeni bir klasöre koyun. Dosya adlarında Türkçe karakter ve boşluk kullanmayın.</span></div></li>
+  <li><div><b>Komutu yazın</b><span>Claude Code'da o klasörü açın ve <code>/emlak-video-studyosu</code> yazın. Claude bilgileri sorar, planı gösterir, onayınızla videoyu çıkarır.</span></div></li>
+</ol>
+
+<p>Claude.ai'de de Customize &gt; Skills bölümünden ZIP'i yükleyebilirsiniz; ancak video dışa aktarma bilgisayarınızda çalıştığı için en sorunsuz sonuç Claude Code'da alınır.</p>
+
+<h2>İlan videosunda dikkat edilecekler</h2>
+
+<ul>
+  <li><strong>Bilgiler ilanla aynı olmalı.</strong> Videodaki fiyat, metrekare, oda sayısı ve konum yayındaki ilanla birebir aynı olmalı. Skill hiçbir rakamı uydurmaz; bilmediği alanı sorar ya da o efekti kullanmaz.</li>
+  <li><strong>Yazılar güvenli alanda kalmalı.</strong> Instagram'ın açıklama ve düğmeleri ekranın altını ve sağını kapatır. Şablonlar bu alanları boş bırakacak şekilde ayarlandı.</li>
+  <li><strong>Müzik hakkı olan bir parça seçin.</strong> Instagram'ın kendi müzik kütüphanesi en güvenli yol.</li>
+  <li><strong>Efekt cümleyi desteklemeli.</strong> Fiyat söylenirken fiyat sayacı, konum söylenirken harita. Rastgele efekt videoyu ucuzlatır.</li>
+</ul>
+
+<p>Çekimden dışa aktarmaya kadar tüm kurgu akışını <a href="/blog/claude-ile-video-kurgusu-7-adim-2026/">Claude ile video kurgusu</a> yazımızda adım adım anlattık. Move to Social olarak emlak ofislerine <a href="/#hizmetler">Reels çekimi, kurgu ve hesap yönetimi</a> hizmeti veriyoruz; ilan videolarınızı markanızın renkleriyle biz de hazırlayabiliriz.</p>

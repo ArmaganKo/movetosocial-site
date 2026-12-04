@@ -1,0 +1,18 @@
+Emlak ilanlarında video artık standart. Fark yaratan, videonun içindeki bilgiyi ne kadar hızlı ve net verdiği.
+
+Claude Code için Emlak Video Stüdyosu adında ücretsiz bir skill paketi hazırladık. İlan görüntülerini bir klasöre koyup tek komut yazıyorsunuz; Claude ilan bilgilerini soruyor, plan çıkarıyor ve onayla dikey bir MP4 veriyor.
+
+Paketteki 14 efektten bazıları:
+
+- Sıfırdan sayan fiyat
+- Pin düşen konum haritası
+- Dakikalarıyla mesafe listesi
+- Çizgi çizgi çizilen kat planı
+- Mimari çizimden gerçek görüntüye geçiş
+
+Çıkarım: Efektin değeri süs olmasında değil, alıcının soracağı soruyu (ne kadar, nerede, kaç metrekare) ilk 10 saniyede cevaplamasında.
+
+Kurulum, hazır komutlar ve PDF rehber:
+https://www.movetosocial.com.tr/blog/claude-ile-emlak-videosu-14-efekt-2026/
+
+#gayrimenkul #yapayzeka #dijitalpazarlama
