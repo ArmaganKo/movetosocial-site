@@ -1,0 +1,75 @@
+{
+  "slug": "sosyal-medya-yonetimi-fiyatlari-2026",
+  "baslik": "Sosyal Medya Yönetimi Ücreti 2026: Fiyatı Belirleyen 7 Kalem",
+  "aciklama": "Sosyal medya yönetimi ücreti neye göre değişir? Platform, içerik adedi, çekim, reklam ve raporlama dahil fiyatı belirleyen 7 kalem ve teklif karşılaştırma adımları.",
+  "ozet": "Sosyal medya yönetimi ücreti tek bir fiyat değil; 7 kalemin toplamıdır: platform sayısı, aylık içerik adedi ve formatı, çekim, reklam yönetimi, mesaj ve yorum yönetimi, strateji ve raporlama, sözleşme süresi ve ek hizmetler. Reklam bütçesi ajans ücretinden ayrıdır. Türkiye'de 2024'te medya yatırımlarının yüzde 74,2'si dijitale gitti (RD/Deloitte). Teklifleri kapsamı kalem kalem yazdırarak karşılaştırın.",
+  "kart": "Platform sayısından reklam yönetimine, sosyal medya yönetimi teklifinizi oluşturan 7 kalem ve teklif karşılaştırma rehberi.",
+  "kategori": "Rehber",
+  "etiketler": [
+    "sosyal medya yönetimi",
+    "sosyal medya fiyatları",
+    "ajans ücreti",
+    "sosyal medya ajansı",
+    "reklam yönetimi",
+    "dijital pazarlama",
+    "KOBİ"
+  ],
+  "tarih": "2026-12-09",
+  "kapak": {
+    "beyaz": "Sosyal Medya Yönetimi",
+    "yesil": "Ücreti: 7 Kalem"
+  },
+  "alt": [
+    "Sosyal medya yönetimi ücreti 2026 blog kapağı, Move to Social logolu yeşil tasarım",
+    "Sosyal medya yönetimi fiyatlarını belirleyen 7 kalem rehberi kapak görseli"
+  ],
+  "ilgili": [
+    "sosyal-medya-ajansi-secerken-10-soru-2026",
+    "instagram-reklam-butcesi-2026",
+    "tiktok-reklam-butcesi-2026"
+  ],
+  "cta": {
+    "baslik": "Size özel teklifi birlikte çıkaralım",
+    "metin": "Hazır paketle çalışmıyoruz. Hedefinizi WhatsApp'tan konuşalım, kapsamı kalem kalem yazan bir teklif hazırlayalım."
+  },
+  "sss": [
+    {
+      "s": "Sosyal medya yönetimi fiyatları neye göre belirlenir?",
+      "c": "Yönetilecek platform sayısı, aylık içerik adedi ve formatı (tasarım, carousel, video), çekim ihtiyacı, reklam yönetiminin dahil olup olmadığı, mesaj ve yorum yönetimi, strateji ve raporlama ile sözleşme süresi fiyatı belirler."
+    },
+    {
+      "s": "Reklam bütçesi ajans ücretine dahil mi?",
+      "c": "Genellikle hayır. Reklam bütçesi doğrudan Meta, TikTok ya da Google'a ödenir; ajans ücreti kampanyanın kurulması ve yönetimi içindir. Teklifte bu iki kalemi ayrı satırlarda görmeniz şeffaflık sağlar."
+    },
+    {
+      "s": "Kendi ekibimi mi kurmalıyım, ajansla mı çalışmalıyım?",
+      "c": "2026'da asgari ücretli bir çalışanın imalat dışı sektörde işverene aylık maliyeti, 2 puanlık SGK teşvikiyle 40.214,03 TL (PwC Türkiye). Tek kişinin strateji, çekim, kurgu, reklam ve raporlamayı birlikte yapması zordur; birçok işletme iç ekip ile ajansı birlikte kullanır."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Marketing Türkiye — Türkiye 2024 Tahmini Medya ve Reklam Yatırımları Raporu, RD/Deloitte (28 Nisan 2025)",
+      "url": "https://marketingturkiye.com.tr/?p=180735"
+    },
+    {
+      "ad": "Hürriyet Daily News — Foreign digital platforms take majority of media investments",
+      "url": "https://www.hurriyetdailynews.com/foreign-digital-platforms-take-majority-of-media-investments-217827"
+    },
+    {
+      "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı — 2026 yılı asgari ücreti (23 Aralık 2025)",
+      "url": "https://csgb.gov.tr/tr/haberler/2026-yilinda-gecerli-olacak-yeni-asgari-ucret-28-bin-75-lira-olarak-belirlendi/"
+    },
+    {
+      "ad": "PwC Türkiye — 2026 yılı asgari ücreti ve sektörlere göre işveren maliyeti",
+      "url": "https://www.pwc.com.tr/tr/medya/kose-yazilari/celal-ozcan/2026-yili-asgari-ucreti-ve-sektorlere-gore-isveren-maliyeti.html"
+    },
+    {
+      "ad": "Gartner — 2026 CMO Spend Survey basın bülteni (11 Mayıs 2026)",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities"
+    },
+    {
+      "ad": "Gartner — Awareness and conversion account for 62.6% of total media spend (8 Haziran 2026)",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-06-08-gartner-marketing-survey-finds-awareness-and-conversion-account-for-62-6-of-total-media-spend"
+    }
+  ]
+}
