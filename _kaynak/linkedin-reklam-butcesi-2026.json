@@ -1,0 +1,34 @@
+{
+  "slug": "linkedin-reklam-butcesi-2026",
+  "baslik": "LinkedIn Reklam Bütçesi 2026: Günlük 10 Dolardan 5 Adım",
+  "aciklama": "LinkedIn reklam bütçesi 2026: alt sınır günlük 10 dolar, ama doğru tutarı müşteri değeri belirler. 5 adımda aylık plan, 95:5 kuralı ve Türkiye LinkedIn verileri.",
+  "ozet": "LinkedIn reklamında en düşük günlük bütçe 10 dolar, yeni bir kampanyada en düşük toplam bütçe 100 dolar. Ancak doğru tutarı bu sınır değil, kazanılan bir müşterinin değeri ve talep başına ödeyebileceğiniz maliyet belirler. LinkedIn, sponsorlu içerikte kitlenin 50.000'in üzerinde tutulmasını öneriyor. Bütçenin tamamını form toplamaya ayırmayın: potansiyel kurumsal alıcıların yaklaşık yüzde 95'i bugün satın almaya hazır değil. Türkiye'de LinkedIn'in 25 milyon üyesi var.",
+  "kart": "LinkedIn reklamına ayda ne kadar ayırmalı? Resmi alt sınırlar, müşteri değerine göre 5 adımda bütçe hesabı, 95:5 kuralı ve sektör örnekleri.",
+  "kategori": "Rehber",
+  "etiketler": ["LinkedIn reklam bütçesi", "LinkedIn reklamı", "LinkedIn Ads", "B2B pazarlama", "reklam bütçesi", "dijital reklam", "sosyal medya reklamı"],
+  "tarih": "2026-12-16",
+  "kapak": {"beyaz": "LinkedIn Reklam", "yesil": "Bütçesi: 5 Adım"},
+  "alt": [
+    "LinkedIn reklam bütçesi 2026 blog kapağı, günlük 10 dolar alt sınırdan 5 adımda aylık B2B reklam planı rehberi, Move to Social logolu",
+    "LinkedIn Ads bütçe planlama rehberi 2026, Türkiye LinkedIn üye sayısı ve 95:5 kuralına göre bütçe dağılımı kapak görseli"
+  ],
+  "ilgili": ["linkedin-sirket-sayfasi-7-adim-2026", "instagram-reklam-butcesi-2026", "tiktok-reklam-butcesi-2026"],
+  "cta": {
+    "baslik": "LinkedIn bütçenizi birlikte planlayalım",
+    "metin": "Müşteri değeri hesabından reklam metinlerine ve kampanya yönetimine kadar neler yapabileceğimizi WhatsApp'tan konuşalım."
+  },
+  "sss": [
+    {"s": "LinkedIn reklamı için en az ne kadar bütçe gerekir?", "c": "LinkedIn Marketing Solutions'a göre her reklam biçiminde en düşük günlük bütçe 10 dolar. Henüz yayına girmemiş yeni bir kampanyada en düşük toplam bütçe 100 dolar; yayındaki kampanyada ise alt sınır 10 dolar çarpı planlanan gün sayısıdır. Dinamik grup bütçesi kullanılıyorsa kampanya başına günlük alt sınır 30 dolardır."},
+    {"s": "LinkedIn reklam bütçesi nasıl hesaplanır?", "c": "Önce kazanılan bir müşterinin değerini ve gelen taleplerin kaçının satışa döndüğünü bulun; bir talep için ödeyebileceğiniz en yüksek tutar buradan çıkar. Günlük bütçeyi 10 dolar alt sınırın üzerinde bu hedefe göre belirleyin, 30 ile çarparak aylık bütçeye ulaşın ve ilk 2-4 haftayı test olarak kullanın."},
+    {"s": "LinkedIn reklamında kitle ne kadar büyük olmalı?", "c": "LinkedIn, sponsorlu içerik ve metin reklamlarında hedef kitlenin 50.000'in, mesaj reklamlarında 15.000'in üzerinde tutulmasını ve 2-3'ten fazla hedefleme kırılımı eklenmemesini öneriyor."},
+    {"s": "LinkedIn reklam bütçesi nasıl bölünmeli?", "c": "LinkedIn'in B2B Institute'una göre potansiyel kurumsal alıcıların yaklaşık yüzde 95'i bugün satın almaya hazır değil. Bu yüzden bütçenin tamamını form toplamaya değil, bir kısmını da ileride alıcı olacak karar vericilere yönelik bilinirlik içeriklerine ayırmak gerekir. Satış döngüsü uzadıkça bilinirliğin payı artar."}
+  ],
+  "kaynaklar": [
+    {"ad": "LinkedIn Marketing Solutions — Maximize your budget (Aralık 2026'da erişildi)", "url": "https://business.linkedin.com/advertise/ads/best-practices/maximize-your-budget"},
+    {"ad": "LinkedIn Marketing Solutions — Ad targeting best practices (Aralık 2026'da erişildi)", "url": "https://business.linkedin.com/advertise/ads/targeting/ad-targeting-best-practices"},
+    {"ad": "DataReportal — Digital 2027: Turkey (5 Kasım 2026)", "url": "https://datareportal.com/reports/digital-2027-turkey"},
+    {"ad": "The B2B Institute at LinkedIn — The 95-5 Rule", "url": "https://business.linkedin.com/it/it/advertise/resources/b2b-institute/b2b-research/trends/95-5-rule"},
+    {"ad": "Marketing Week — Peter Weinberg, Jon Lombardo: The 95:5 rule is the new 60:40 rule", "url": "https://www.marketingweek.com/peter-weinberg-jon-lombardo-95-5-rule"},
+    {"ad": "LinkedIn Pressroom — Business Highlights (29 Ekim 2025)", "url": "https://news.linkedin.com/2025/Q1-Business-Highlights"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "linkedin-reklam-butcesi-2026",
+  "slaytlar": [
+    {"tip": "kapak", "etiket": "Rehber", "beyaz": "LinkedIn reklamına", "yesil": "ne kadar ayırmalı?", "alt": "Alt sınırdan aylık plana 5 adım."},
+    {"tip": "rakam", "rakam": "25,0 M", "baslik": "LinkedIn'in Türkiye'deki üye sayısı", "metin": "Reklam erişimi bir yılda %19 arttı.", "kaynak": "DataReportal, Ekim 2026"},
+    {"tip": "rakam", "rakam": "10 $", "baslik": "kampanya için günlük alt sınır", "metin": "Yeni kampanyada toplam bütçe en az 100 dolar.", "kaynak": "LinkedIn Marketing Solutions, 2026"},
+    {"tip": "rakam", "rakam": "50.000+", "baslik": "önerilen kitle büyüklüğü", "metin": "Sponsorlu içerik için. Mesaj reklamında 15.000+.", "kaynak": "LinkedIn Marketing Solutions, 2026"},
+    {"tip": "liste", "baslik": "5 adımda aylık bütçe", "maddeler": ["Tek bir hedef seçin", "Müşteri değerini hesaplayın", "Kitleyi 50.000+ tutun", "2-4 hafta test edin", "Talep ve bilinirliğe bölün"]},
+    {"tip": "madde", "no": "95:5", "baslik": "Alıcıların %95'i bugün hazır değil", "metin": "Bütçenin tamamını form toplamaya değil, bir kısmını bilinirliğe ayırın."},
+    {"tip": "liste", "baslik": "Sık yapılan hatalar", "maddeler": ["Alt sınırı hedef sanmak", "Kitleyi aşırı daraltmak", "Tek reklamla başlamak", "Yalnızca form toplamak", "Insight Tag kurmamak"]},
+    {"tip": "cta", "baslik": "Hesabın tamamı blogumuzda", "metin": "Örnek hesap ve sektörlere göre öneriler:"}
+  ],
+  "instagram": {
+    "aciklama": "LinkedIn reklamı günlük 10 dolarla açılır. Ama sonuç almak için gereken tutar bu değil. 🎯\n\nLinkedIn'in Türkiye'de 25 milyon üyesi var ve reklam erişimi bir yılda %19 arttı. Doğru bütçeyi alt sınır değil, kazandığınız bir müşterinin değeri belirliyor. Üstelik potansiyel kurumsal alıcıların %95'i bugün satın almaya hazır değil.\n\nKaydırın, bütçeyi 5 adımda nasıl hesaplayacağınızı ve nasıl böleceğinizi görün. Örnek hesap ve sektör önerileriyle yazının tamamı blogumuzda: movetosocial.com.tr/blog\n\nKaydedin, ilk LinkedIn kampanyanızı açarken lazım olacak.",
+    "hashtag": ["#linkedinreklam", "#linkedinads", "#b2bpazarlama", "#reklambütçesi", "#movetosocial"]
+  },
+  "linkedin": "\"LinkedIn'de reklam pahalı mı?\" sorusunun cevabı, alt sınırda değil müşteri değerinde.\n\nDataReportal'ın Ekim 2026 verisine göre LinkedIn'in Türkiye'de 25 milyon üyesi var; reklam erişimi bir yılda %19 arttı.\n\nLinkedIn'in kendi rehberlerine göre bütçe planlarken:\n\n• En düşük günlük bütçe 10 dolar; yeni bir kampanyada en düşük toplam bütçe 100 dolar.\n• Dinamik grup bütçesinde kampanya başına günlük alt sınır 30 dolar.\n• Sponsorlu içerikte kitle 50.000'in, mesaj reklamında 15.000'in üzerinde tutulmalı.\n• 2-3'ten fazla hedefleme kırılımı eklenmemeli.\n• B2B Institute'un 95:5 kuralına göre potansiyel kurumsal alıcıların yaklaşık %95'i bugün satın almaya hazır değil.\n\nÇıkarım: Alt sınır reklamı yayına sokar. Sonucu getiren, müşteri değerine göre kurulan hesap ve bütçenin talep ile bilinirlik arasında doğru bölünmesidir.\n\nÖrnek hesap ve sektörlere göre öneriler:\n{link}\n\n#b2bpazarlama #linkedinads #dijitalpazarlama"
+}
