@@ -1,0 +1,75 @@
+{
+  "slug": "yapay-zeka-pazarlama-istatistikleri-2026",
+  "baslik": "Yapay Zeka Pazarlama İstatistikleri 2026: %51 Pazarlamada",
+  "aciklama": "Yapay zeka pazarlama istatistikleri 2026: Türkiye'de girişimlerin %14'ü yapay zeka kullanıyor, %51'i pazarlama ve satışta. TÜİK, Eurostat ve HubSpot verileri.",
+  "ozet": "TÜİK'in Ekim 2026'da yayımladığı verilere göre Türkiye'de 10 ve daha fazla çalışanı olan girişimlerin yüzde 14'ü yapay zeka kullanıyor; oran bir yılda yüzde 7,5'ten neredeyse ikiye katlandı. Kullanan girişimlerin yüzde 51'i yapay zekayı en çok pazarlama ve satışta kullanıyor. Üretken yapay zeka kullanan bireylerin oranı da yüzde 19,2'den 37,6'ya çıktı. AB'de ise oran yüzde 32,5. Yani rakibiniz pazarlamada yapay zekayı çoktan denemeye başladı.",
+  "kart": "TÜİK, Eurostat ve HubSpot'un 2026 verileriyle işletmeler yapay zekayı pazarlamada ne kadar ve nasıl kullanıyor, küçük işletmeler nereden başlamalı.",
+  "kategori": "Veri",
+  "etiketler": [
+    "yapay zeka",
+    "yapay zeka pazarlama",
+    "dijital pazarlama",
+    "KOBİ",
+    "içerik üretimi",
+    "sosyal medya pazarlaması",
+    "veri"
+  ],
+  "tarih": "2026-12-21",
+  "kapak": {
+    "beyaz": "Yapay zeka kullanımı:",
+    "yesil": "bir yılda 2 kat arttı"
+  },
+  "alt": [
+    "Yapay zeka pazarlama istatistikleri 2026 blog kapağı, Türkiye'de girişimlerde yapay zeka kullanımı iki katına çıktı, Move to Social logolu yeşil tasarım",
+    "Türkiye ve AB'de işletmelerin pazarlamada yapay zeka kullanımı 2026 verileri kapak görseli"
+  ],
+  "ilgili": [
+    "turkiye-sosyal-medya-istatistikleri-2026",
+    "yapay-zeka-ile-video-duzenleme-6-komut-2026",
+    "video-pazarlama-istatistikleri-2026"
+  ],
+  "cta": {
+    "baslik": "Yapay zekayı pazarlamanıza birlikte katalım",
+    "metin": "İçerik üretimi, Reels kurgusu ve ekibiniz için yapay zeka eğitimi konusunda neler yapabileceğimizi WhatsApp'tan konuşalım."
+  },
+  "sss": [
+    {
+      "s": "Türkiye'de kaç işletme yapay zeka kullanıyor?",
+      "c": "TÜİK'in Ekim 2026'da yayımladığı Yapay Zeka İstatistikleri'ne göre 10 ve daha fazla çalışanı olan girişimlerin yüzde 14'ü yapay zeka teknolojisi kullanıyor. Bu oran 2025'te yüzde 7,5, 2021'de yüzde 2,7'ydi. 250 ve üzeri çalışanı olan büyük girişimlerde oran yüzde 37,1."
+    },
+    {
+      "s": "İşletmeler yapay zekayı en çok ne için kullanıyor?",
+      "c": "Aynı TÜİK verisine göre yapay zeka kullanan girişimlerin yüzde 51'i onu pazarlama veya satış için kullanıyor; bu, tüm amaçlar arasında birinci sırada. Ardından yüzde 46,3 ile Ar-Ge ve yenilik, yüzde 43,4 ile üretim veya hizmet süreçleri geliyor."
+    },
+    {
+      "s": "Küçük işletmeler yapay zekayı neden kullanmıyor?",
+      "c": "TÜİK 2026 verisine göre yapay zekayı kullanmayı düşünüp henüz kullanmayan girişimlerin yüzde 72,3'ü uzmanlık eksikliğini, yüzde 66,4'ü hukuki belirsizliği, yüzde 65,4'ü veri koruma ve gizlilik endişesini neden olarak gösteriyor. En büyük engel teknoloji değil, bilgi."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Bloomberg HT — TÜİK Yapay Zeka İstatistikleri 2026: Türkiye'de yapay zeka kullanımı yaklaşık iki kat arttı (2 Ekim 2026)",
+      "url": "https://bloomberght.com/turkiye-de-yapay-zeka-kullanimi-yaklasik-iki-kat-artti-3790100"
+    },
+    {
+      "ad": "Ekonomim — Türkiye'de üretken yapay zeka kullanımı bir yılda iki katına çıktı (2 Ekim 2026)",
+      "url": "https://www.ekonomim.com/ekonomi/turkiyede-uretken-yapay-zeka-kullanimi-bir-yilda-iki-katina-cikti-haberi-922127"
+    },
+    {
+      "ad": "Bloomberg HT — TÜİK Yapay Zeka İstatistikleri 2025: Yapay zeka kullanan girişimlerin oranı 4 yılda 3 katına çıktı (1 Ekim 2025)",
+      "url": "https://www.bloomberght.com/yapay-zeka-kullanan-girisimlerin-orani-4-yilda-3-katina-cikti-3758311"
+    },
+    {
+      "ad": "Eurostat — The use of artificial intelligence technologies in the European Union, Key results, 2026 edition",
+      "url": "https://ec.europa.eu/eurostat/web/products-statistical-reports/w/ks-01-26-009"
+    },
+    {
+      "ad": "The Brussels Times — EU businesses see surge in AI adoption (15 Aralık 2026)",
+      "url": "https://www.brusselstimes.com/2451418/eu-businesses-see-surge-in-ai-adoption-doubling-growth-within-a-year"
+    },
+    {
+      "ad": "HubSpot — 2026 State of Marketing: Data from 1,500+ global marketers",
+      "url": "https://blog.hubspot.com/marketing/inbound-marketing-data"
+    }
+  ]
+}
