@@ -1,0 +1,37 @@
+{
+  "slug": "google-ads-butcesi-2026",
+  "baslik": "Google Ads Bütçesi 2026: Günlük Tutarı Bulan 5 Adım",
+  "aciklama": "Google Ads bütçesi 2026: alt sınır yok, ama günlük harcama bütçenin 2 katına çıkabilir. Hedef maliyete göre 5 adımda aylık plan, Türkiye ek ücreti ve arama verileri.",
+  "ozet": "Google Ads'te zorunlu bir alt bütçe yok; tutarı siz belirlersiniz. Ancak girdiğiniz rakam ortalama günlük bütçedir: Google bir günde bunun 2 katına kadar harcayabilir, ay sonunda ise günlük bütçenin 30,4 katını geçmez. Doğru tutarı hedef sonuç maliyetiniz ve tıklama maliyetleri belirler. Türkiye'de 1 Ocak 2027'den itibaren faturaya eklenen düzenleyici ek ücret yüzde 4,5'ten yüzde 2,25'e iniyor. Google, Kasım 2026'da Türkiye'deki aramaların yüzde 77,8'ini aldı.",
+  "kart": "Google Ads'e ayda ne kadar ayırmalı? Günlük bütçenin 2 kat ve 30,4 kat kuralı, hedef maliyete göre 5 adımda hesap, Türkiye ek ücreti ve arama verileri.",
+  "kategori": "Rehber",
+  "etiketler": ["Google Ads bütçesi", "Google Ads", "Google reklamı", "reklam bütçesi", "arama reklamı", "dijital reklam", "KOBİ pazarlama"],
+  "tarih": "2026-12-23",
+  "kapak": {"beyaz": "Google Ads", "yesil": "Bütçesi: 5 Adım"},
+  "alt": [
+    "Google Ads bütçesi 2026 blog kapağı, günlük bütçenin 2 kat ve 30,4 kat kuralıyla 5 adımda aylık reklam planı rehberi, Move to Social logolu",
+    "Google Ads reklam bütçesi planlama rehberi 2026, Türkiye arama motoru payı ve Google ek ücreti bilgisiyle kapak görseli"
+  ],
+  "ilgili": ["instagram-reklam-butcesi-2026", "google-isletme-profili-7-adim-2026", "tiktok-reklam-butcesi-2026"],
+  "cta": {
+    "baslik": "Google Ads bütçenizi birlikte planlayalım",
+    "metin": "Anahtar kelime araştırmasından hedef maliyet hesabına ve kampanya yönetimine kadar neler yapabileceğimizi WhatsApp'tan konuşalım."
+  },
+  "sss": [
+    {"s": "Google Ads için en az ne kadar bütçe gerekir?", "c": "Google Ads'te zorunlu bir alt bütçe yoktur; ortalama günlük bütçeyi siz belirlersiniz. Ancak bütçe, bir sonuç için ödeyebileceğiniz hedef maliyetin ve anahtar kelimelerinizin tıklama maliyetinin altında kalırsa reklamlar yeterli veri toplayamaz. Talep Yaratma (Demand Gen) kampanyalarında Google, günlük bütçenin hedef dönüşüm maliyetinin en az 20 katı olmasını öneriyor."},
+    {"s": "Google Ads günlük bütçeyi aşar mı?", "c": "Evet, bir gün içinde aşabilir. Google'ın yardım sayfasına göre çoğu kampanyada günlük harcama ortalama günlük bütçenin 2 katına çıkabilir. Buna karşılık ay sonunda ödenen tutar, ortalama günlük bütçenin 30,4 katını geçmez; 30,4 bir aydaki ortalama gün sayısıdır."},
+    {"s": "Google Ads aylık bütçesi nasıl hesaplanır?", "c": "Ayda kaç sonuç istediğinizi hedef sonuç maliyetiyle çarpın; çıkan tutarı 30,4'e bölerek ortalama günlük bütçeyi bulun. Tıklama maliyetlerini Anahtar Kelime Planlayıcı'dan kontrol edin, Türkiye'deki faturaya eklenen düzenleyici ek ücreti de hesaba katın."},
+    {"s": "Türkiye'de Google Ads faturasına ek ücret ekleniyor mu?", "c": "Evet. Google'ın ülkeye özel ek ücretler sayfasına göre Türkiye'deki reklamlara uygulanan düzenleyici işletme maliyeti ek ücreti 1 Ocak 2027'den itibaren yüzde 4,5'ten yüzde 2,25'e indirildi. Vergiler bu ek ücretten ayrı olarak faturaya yansır."}
+  ],
+  "kaynaklar": [
+    {"ad": "Google Ads Help — About average daily budgets", "url": "https://support.google.com/google-ads/answer/6385083?hl=en"},
+    {"ad": "Google Ads Help — About spending limits", "url": "https://support.google.com/google-ads/answer/10486637?hl=en"},
+    {"ad": "Google Ads Help — About overdelivery and your average daily budget", "url": "https://support.google.com/google-ads/answer/1704443"},
+    {"ad": "Google Ads Help — Fix Demand Gen campaigns not running or low traffic: Low budget", "url": "https://support.google.com/google-ads/answer/14718973"},
+    {"ad": "Google Ads Help — Learning and review periods", "url": "https://support.google.com/google-ads/answer/12563349?hl=en-GB"},
+    {"ad": "Google Ads Help — Jurisdiction-specific surcharges", "url": "https://support.google.com/google-ads/answer/9750227?hl=en"},
+    {"ad": "StatCounter Global Stats — Search Engine Market Share Turkey (Kasım 2026)", "url": "https://gs.statcounter.com/search-engine-market-share/all/turkey"},
+    {"ad": "DataReportal — Digital 2027: Turkey (Kepios, Kasım 2026)", "url": "https://datareportal.com/reports/digital-2027-turkey"},
+    {"ad": "Deloitte / RD, IAB Türkiye, MMA TR — Türkiye'de Tahmini Medya ve Reklam Yatırımları 2024 Raporu (Nisan 2025)", "url": "https://rd.org.tr/Assets/uploads/537051d2-7648-492c-b3d2-967ec20ea917.pdf"}
+  ]
+}

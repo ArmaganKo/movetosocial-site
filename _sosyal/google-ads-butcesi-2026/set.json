@@ -1,0 +1,18 @@
+{
+  "slug": "google-ads-butcesi-2026",
+  "slaytlar": [
+    {"tip": "kapak", "etiket": "Rehber", "beyaz": "Google Ads'e", "yesil": "ne kadar ayırmalı?", "alt": "Günlük bütçeden aylık plana 5 adım."},
+    {"tip": "rakam", "rakam": "%77,8", "baslik": "Google'ın Türkiye'deki arama payı", "metin": "Yandex %20,8 ile ikinci, Bing %1'in altında.", "kaynak": "StatCounter, Kasım 2026"},
+    {"tip": "rakam", "rakam": "2 kat", "baslik": "bir günde harcanabilecek en fazla tutar", "metin": "Ay sonunda ise günlük bütçenin 30,4 katını geçmez.", "kaynak": "Google Ads Yardım Merkezi"},
+    {"tip": "madde", "no": "÷30,4", "baslik": "Aylık tutar ÷ 30,4 = günlük bütçe", "metin": "Sonuç sayısı × hedef maliyet aylık bütçeyi verir; 30,4'e bölün."},
+    {"tip": "liste", "baslik": "5 adımda aylık bütçe", "maddeler": ["Tek bir sonuç belirleyin", "Hedef maliyetinizi bulun", "Tıklama maliyetini kontrol edin", "Aylık tutarı hesaplayın", "Test edin, sonra büyütün"]},
+    {"tip": "rakam", "rakam": "%2,25", "baslik": "Türkiye'de Google Ads ek ücreti", "metin": "1 Ocak 2027'den itibaren %4,5'ten %2,25'e iniyor.", "kaynak": "Google Ads Yardım Merkezi"},
+    {"tip": "liste", "baslik": "Sık yapılan hatalar", "maddeler": ["Günlük bütçeyi tavan sanmak", "Dönüşüm takibi kurmamak", "Çok geniş kelime listesi", "Öğrenme döneminde panik", "Ek ücreti unutmak"]},
+    {"tip": "cta", "baslik": "Hesabın tamamı blogumuzda", "metin": "Örnek hesap ve kampanya türüne göre öneriler:"}
+  ],
+  "instagram": {
+    "aciklama": "Google Ads'te alt bütçe yok. Ama girdiğiniz rakam, sandığınız gibi harcanmıyor. 🔍\n\nGünlük bütçe bir tavan değil, ortalama: Google bir günde bunun 2 katına kadar harcayabilir, ay sonunda ise 30,4 katını geçmez. Türkiye'de aramaların %77,8'i Google'dan geliyor; doğru bütçeyi ise hedef maliyetiniz belirliyor.\n\nKaydırın, bütçeyi 5 adımda nasıl hesaplayacağınızı görün. Örnek hesap ve kampanya türüne göre önerilerle yazının tamamı blogumuzda: movetosocial.com.tr/blog\n\nKaydedin, ilk Google Ads kampanyanızı açarken lazım olacak.",
+    "hashtag": ["#googleads", "#googlereklam", "#dijitalpazarlama", "#reklambütçesi", "#movetosocial"]
+  },
+  "linkedin": "\"Google Ads'e ne kadar ayırmalıyız?\" sorusunda en sık atlanan nokta, girilen rakamın nasıl harcandığı.\n\nStatCounter'ın Kasım 2026 verisine göre Türkiye'deki aramaların %77,8'i Google'dan geliyor. Deloitte'un 2024 raporuna göre Türkiye'de arama motoru reklamlarına 29,7 milyar TL yatırıldı.\n\nGoogle Ads Yardım Merkezi'ne göre bütçe planlarken:\n\n• Zorunlu bir alt bütçe yok; girilen rakam ortalama günlük bütçedir.\n• Bir günde bu tutarın 2 katına kadar harcama olabilir, ay sonunda 30,4 katı aşılmaz.\n• Talep Yaratma kampanyalarında günlük bütçenin hedef dönüşüm maliyetinin en az 20 katı olması öneriliyor.\n• Yeni kampanya ya da teklif stratejisinden sonra öğrenme dönemi 7 güne kadar sürebilir.\n• Türkiye'deki ek ücret 1 Ocak 2027'den itibaren %4,5'ten %2,25'e iniyor.\n\nÇıkarım: Doğru bütçeyi platformun sınırı değil, hedef sonuç maliyetinden kurulan hesap belirler.\n\nÖrnek hesap ve kampanya türüne göre öneriler:\n{link}\n\n#dijitalpazarlama #googleads #kobi"
+}
