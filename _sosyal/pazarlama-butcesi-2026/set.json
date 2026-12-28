@@ -1,0 +1,18 @@
+{
+  "slug": "pazarlama-butcesi-2026",
+  "slaytlar": [
+    {"tip": "kapak", "etiket": "Rehber", "beyaz": "Pazarlamaya", "yesil": "ne kadar ayırmalı?", "alt": "Ciroya göre 5 adımda bütçe planı."},
+    {"tip": "rakam", "rakam": "%7,8", "baslik": "büyük şirketlerin pazarlamaya ayırdığı ciro payı", "metin": "Kuzey Amerika, İngiltere ve Avrupa'da 401 yöneticiyle yapılan anket.", "kaynak": "Gartner, 2026"},
+    {"tip": "rakam", "rakam": "%5", "baslik": "ABD'li şirketlerde ortanca oran", "metin": "Ortalama %9; şirketlerin yarısı cirosunun %5'inden azını ayırıyor.", "kaynak": "The CMO Survey, 2026"},
+    {"tip": "rakam", "rakam": "%14,25", "baslik": "sosyal medyanın pazarlama bütçesindeki payı", "metin": "ABD'li şirketler 5 yıl içinde %23'ü bekliyor.", "kaynak": "The CMO Survey, 2026"},
+    {"tip": "rakam", "rakam": "%74", "baslik": "Türkiye'de reklam yatırımının dijitale giden payı", "metin": "2024'te 253,6 milyar TL'nin yaklaşık 158 milyar TL'si.", "kaynak": "Deloitte / RD, IAB TR, 2024"},
+    {"tip": "liste", "baslik": "5 adımda pazarlama bütçesi", "maddeler": ["Ciro hedefini ve marjı yazın", "Bir başlangıç oranı seçin", "Müşteri maliyetiyle kontrol edin", "Bütçeyi kalemlere bölün", "Her ay ölçün, çeyrekte güncelleyin"]},
+    {"tip": "liste", "baslik": "Sık yapılan hatalar", "maddeler": ["Artan parayla bütçe yapmak", "Yalnızca reklamı bütçelemek", "Ölçmeden harcamak", "Bütün yıl aynı dağılım", "Büyük şirket oranını kopyalamak"]},
+    {"tip": "cta", "baslik": "Hesabın tamamı blogumuzda", "metin": "Örnek hesap ve bütçenin nereye harcandığı:"}
+  ],
+  "instagram": {
+    "aciklama": "2027 planını yaparken ilk soru: Pazarlamaya ne kadar ayıracağız? 📊\n\nGartner'ın 2026 anketine göre büyük şirketler cirolarının ortalama %7,8'ini pazarlamaya ayırıyor. ABD'deki The CMO Survey'de ortalama %9, ama ortanca %5. Yani tek bir doğru oran yok; doğru tutarı ciro hedefiniz, marjınız ve bir müşteri için ödeyebileceğiniz maliyet belirliyor.\n\nKaydırın, bütçenizi 5 adımda nasıl kuracağınızı görün. Örnek hesap ve sosyal medyanın bütçedeki payıyla yazının tamamı blogumuzda: movetosocial.com.tr/blog\n\nKaydedin, yeni yılın bütçesini yaparken lazım olacak.",
+    "hashtag": ["#pazarlama", "#pazarlamabütçesi", "#dijitalpazarlama", "#girişimcilik", "#movetosocial"]
+  },
+  "linkedin": "Yeni yıl bütçesinde en çok tartışılan kalemlerden biri pazarlama. Peki şirketler cirolarının yüzde kaçını ayırıyor?\n\n• Gartner 2026 CMO Spend Survey: Kuzey Amerika, İngiltere ve Avrupa'daki büyük şirketlerde ortalama %7,8 (2025'te %7,7).\n• The CMO Survey 2026 (ABD): ortalama %9, ortanca %5.\n• Pazarlama yöneticilerinin %56'sı bütçesinin 2026 stratejisine yetmediğini söylüyor (Gartner).\n• Sosyal medya, ABD'li şirketlerin pazarlama bütçesinin ortalama %14,25'ini alıyor; 5 yıl içinde %23 bekleniyor.\n• Türkiye'de 2024'te 253,6 milyar TL'lik medya ve reklam yatırımının yaklaşık %74'ü dijitale gitti (Deloitte / RD, IAB Türkiye).\n\nÇıkarım: Ortalamalar kıyas noktasıdır. Doğru bütçe, ciro hedefi ve bir müşteri kazanmanın maliyetinden kurulan hesapla bulunur.\n\nCiroya göre 5 adımlık plan ve örnek hesap:\n{link}\n\n#pazarlama #dijitalpazarlama #kobi"
+}

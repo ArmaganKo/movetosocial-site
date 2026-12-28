@@ -1,0 +1,36 @@
+{
+  "slug": "pazarlama-butcesi-2026",
+  "baslik": "Pazarlama Bütçesi 2026: Ciroya Göre 5 Adımda Plan",
+  "aciklama": "Pazarlama bütçesi 2026: şirketler cironun ortalama %7,8 ile %9'unu pazarlamaya ayırıyor. Ciroya göre 5 adımda bütçe planı, sosyal medya payı ve Türkiye verisi.",
+  "ozet": "Tek bir doğru oran yok, ama referans noktaları var. Gartner'ın 2026 anketine göre Kuzey Amerika ve Avrupa'daki büyük şirketler cirolarının ortalama yüzde 7,8'ini pazarlamaya ayırıyor; ABD'deki The CMO Survey'de bu oran yüzde 9, ortanca ise yüzde 5. Kendi tutarınızı bu oranlardan başlayıp ciro hedefiniz, kâr marjınız ve bir müşteri için ödeyebileceğiniz maliyetle kontrol ederek bulun; bütçeyi kalemlere bölüp her ay ölçün.",
+  "kart": "Pazarlamaya cironun yüzde kaçı ayrılmalı? Gartner ve The CMO Survey 2026 verileri, sosyal medyanın bütçedeki payı ve ciroya göre 5 adımda yıllık plan.",
+  "kategori": "Rehber",
+  "etiketler": ["pazarlama bütçesi", "reklam bütçesi", "dijital pazarlama", "sosyal medya bütçesi", "KOBİ pazarlama", "pazarlama planı"],
+  "tarih": "2026-12-28",
+  "kapak": {"beyaz": "Pazarlama Bütçesi", "yesil": "Ciroya Göre 5 Adım"},
+  "alt": [
+    "Pazarlama bütçesi 2026 blog kapağı, cironun yüzde kaçının pazarlamaya ayrılacağını 5 adımda anlatan bütçe planlama rehberi, Move to Social logolu",
+    "Pazarlama bütçesi planlama rehberi 2026, Gartner ve The CMO Survey verileriyle ciroya göre yıllık pazarlama ve sosyal medya bütçesi kapak görseli"
+  ],
+  "ilgili": ["sosyal-medya-yonetimi-fiyatlari-2026", "google-ads-butcesi-2026", "instagram-reklam-butcesi-2026"],
+  "cta": {
+    "baslik": "Pazarlama bütçenizi birlikte planlayalım",
+    "metin": "Ciro hedefinizden kanal dağılımına, reklamdan içerik üretimine kadar bütçenizi nasıl kurabileceğimizi WhatsApp'tan konuşalım."
+  },
+  "sss": [
+    {"s": "Pazarlamaya cironun yüzde kaçı ayrılmalı?", "c": "Herkese uyan tek bir oran yok. Gartner'ın 2026 anketine göre Kuzey Amerika, İngiltere ve Avrupa'daki büyük şirketler cirolarının ortalama yüzde 7,8'ini pazarlamaya ayırıyor. ABD'de yapılan The CMO Survey'de ortalama yüzde 9, ortanca yüzde 5. Bu oranları başlangıç noktası olarak alıp kâr marjınız ve büyüme hedefinizle kontrol edin."},
+    {"s": "Küçük işletme pazarlama bütçesini nasıl hesaplar?", "c": "Önce yıllık ciro hedefini ve kâr marjını yazın, bir referans oran seçin. Sonra bu tutarı, bir müşteri kazanmak için ödeyebileceğiniz en yüksek maliyete ve hedeflediğiniz yeni müşteri sayısına göre kontrol edin. Çıkan bütçeyi reklam, içerik ve araçlar gibi kalemlere bölün, sonuçları her ay ölçün."},
+    {"s": "Pazarlama bütçesinin ne kadarı sosyal medyaya gitmeli?", "c": "ABD'de yapılan The CMO Survey 2026'ya göre şirketler pazarlama bütçelerinin ortalama yüzde 14,25'ini sosyal medyaya ayırıyor ve bu payın beş yıl içinde yüzde 23'e çıkmasını bekliyor. Doğru pay, müşterilerinizin hangi kanalda olduğuna göre değişir."},
+    {"s": "Pazarlama bütçesi ile reklam bütçesi aynı şey mi?", "c": "Hayır. Reklam bütçesi yalnızca ücretli medya harcamasıdır. Pazarlama bütçesi buna ek olarak içerik üretimi, ekip ya da ajans ücretleri, yazılımlar ve araştırmayı da kapsar. Gartner'ın 2026 verisine göre ücretli medya, pazarlama bütçelerinin yüzde 31,4'ünü oluşturuyor."}
+  ],
+  "kaynaklar": [
+    {"ad": "Gartner — 2026 CMO Spend Survey basın bülteni (11 Mayıs 2026)", "url": "https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities"},
+    {"ad": "Gartner — CMO Spend 2026 (Haziran 2026)", "url": "https://www.gartner.com/en/articles/cmo-spend"},
+    {"ad": "Gartner — Awareness and Conversion Account for 62.6% of Total Media Spend (8 Haziran 2026)", "url": "https://www.gartner.com/en/newsroom/press-releases/2026-06-08-gartner-marketing-survey-finds-awareness-and-conversion-account-for-62-6-of-total-media-spend"},
+    {"ad": "Gartner — 2025 CMO Spend Survey basın bülteni (12 Mayıs 2025)", "url": "https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue"},
+    {"ad": "Duke Fuqua — CMOs Face Headwinds Even as Marketing Value and AI Impact Grow (The CMO Survey 2026, 31 Mart 2026)", "url": "https://www.fuqua.duke.edu/duke-fuqua-insights/CMOs-Face-Headwinds-Even-as-Marketing-Value-and-AI-impact-grow"},
+    {"ad": "The CMO Survey — Topline Report 2026", "url": "https://cmosurvey.org/wp-content/uploads/2026/03/The_CMO_Survey-Topline_Report-2026.pdf"},
+    {"ad": "Duke Fuqua — Marketing's Strategic Influence Expands, As Does Scrutiny (The CMO Survey 2025)", "url": "https://www.fuqua.duke.edu/duke-fuqua-insights/marketing-strategic-influence-expands-as-does-scrutiny"},
+    {"ad": "Deloitte / RD, IAB Türkiye, MMA TR — Türkiye'de Tahmini Medya ve Reklam Yatırımları 2024 Raporu (Nisan 2025)", "url": "https://rd.org.tr/Assets/uploads/537051d2-7648-492c-b3d2-967ec20ea917.pdf"}
+  ]
+}
