@@ -1,0 +1,34 @@
+{
+  "slug": "klinikler-icin-sosyal-medya-7-adim-2027",
+  "baslik": "Klinikler İçin Sosyal Medya: Kurallara Uygun 7 Adım 2027",
+  "aciklama": "Klinikler için sosyal medya rehberi 2027: öncesi-sonrası görsel, hasta yorumu, fiyat ve sponsorlu reklam kuralları ile hastaya güven veren 7 uygulanabilir adım.",
+  "ozet": "Klinikler sosyal medyada bilgilendirme yapabilir, reklam yapamaz. Kasım 2025 tarihli yönetmeliğe göre yurt içine yönelik paylaşımlarda fiyat, kampanya, hasta teşekkürü ve açılışın ilk ayı dışında sponsorlu tanıtım yasak. Öncesi-sonrası görselleri ise rıza, tarih, aynı çekim koşulları, uyarı metni ve kapalı etkileşim şartıyla mümkün. En sağlam yol: hekimin hasta sorularını cevapladığı içerikler, eksiksiz harita kaydı ve her paylaşım için onay.",
+  "kart": "Sağlıkta reklam yasak, bilgilendirme serbest. Öncesi-sonrası, hasta yorumu, fiyat ve sponsorlu reklam kurallarıyla klinikler için 7 adım.",
+  "kategori": "Sektör",
+  "etiketler": ["klinik", "sağlık sektörü", "diş kliniği", "sosyal medya yönetimi", "Instagram", "sağlıkta tanıtım", "içerik stratejisi"],
+  "tarih": "2027-01-01",
+  "kapak": {"beyaz": "Klinik hesabınız", "yesil": "kurallara uygun mu?"},
+  "alt": [
+    "Klinikler için sosyal medya 2027 blog kapağı, sağlıkta tanıtım kurallarına uygun 7 adım, Move to Social logolu yeşil tasarım",
+    "Diş kliniği ve muayenehaneler için kurallara uygun sosyal medya rehberi kapak görseli"
+  ],
+  "ilgili": ["google-isletme-profili-7-adim-2026", "guzellik-salonu-instagram-6-adim-2026", "sosyal-medya-ajansi-secerken-10-soru-2026"],
+  "cta": {
+    "baslik": "Kliniğinizin hesabını birlikte planlayalım",
+    "metin": "Hekim videoları, bilgilendirici içerik planı ve paylaşım onay düzenini nasıl kurabileceğimizi WhatsApp'tan konuşalım."
+  },
+  "sss": [
+    {"s": "Klinikler öncesi-sonrası fotoğrafı paylaşabilir mi?", "c": "Evet, ama şartlı. Kasım 2025 tarihli yönetmeliğe göre hastanın yazılı ya da elektronik açık rızası, aynı ortam ve teknik koşullarda çekim, tarih bilgisi ve sonuçların kişiden kişiye değişebileceğini belirten uyarı gerekir. Görsel sonradan düzeltilemez, sponsorlu yayınlanamaz ve etkileşimler kapatılmalıdır."},
+    {"s": "Klinikler Instagram veya Google reklamı verebilir mi?", "c": "Yurt içine yönelik ücretli, sponsorlu ya da öne çıkarmaya yönelik tanıtım genel olarak yasak. Sağlık tesisleri için açılıştan sonraki ilk bir ayda istisna var. Uluslararası sağlık turizmi yetkisi olan kuruluşlar ise yurt dışına yönelik ayrı platformlarda farklı kurallara tabi."},
+    {"s": "Hasta yorumları sosyal medyada paylaşılabilir mi?", "c": "Yurt içine yönelik hesaplarda hayır. Hastaların ya da yakınlarının teşekkür ve memnuniyet ifadeleri, başka bir mecrada yazılmış olsa bile reklam amacıyla paylaşılamaz."}
+  ],
+  "kaynaklar": [
+    {"ad": "Sağlık Bakanlığı, Antalya İl Sağlık Müdürlüğü — Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik (12 Kasım 2025)", "url": "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html"},
+    {"ad": "Lexpera — Yönetmeliğin Resmî Gazete metni (sayı 33075)", "url": "https://www.lexpera.com.tr/resmi-gazete/metin/saglik-hizmetlerinde-tanitim-ve-bilgilendirme-faaliyetleri-hakkinda-yonetmelik-33075"},
+    {"ad": "Sağlık Bakanlığı sıkça sorulan sorular belgesi (Kasım 2025)", "url": "https://usaldanismanlik.com/wp-content/uploads/2025/11/TANITIM-BILGILENDIRME-BAKANLIK-SSS-SIKCA-SORULAN-SORULAR.pdf"},
+    {"ad": "Anadolu Ajansı — Sağlık hizmetlerinde tanıtım ve bilgilendirme kurallarına yeni düzenleme (12 Kasım 2025)", "url": "https://www.aa.com.tr/tr/saglik/saglik-hizmetlerinde-tanitim-ve-bilgilendirme-kurallarina-yeni-duzenleme/3741567"},
+    {"ad": "Kazdal Hukuk — Sağlıkta tanıtım yönetmeliği: kurallar ve yaptırımlar", "url": "https://kazdal.av.tr/blog/saglikta-tanitim-ve-bilgilendirme-yonetmeligi-2025/"},
+    {"ad": "DHA — TÜİK Hanehalkı Bilişim Teknolojileri Kullanım Araştırması 2026 (5 Ağustos 2026)", "url": "https://www.dha.com.tr/gundem/tuik-2026da-internet-kullanim-orani-artti-2921681"},
+    {"ad": "AA / Memurlar.Net — Hizmet İhracatçıları Birliği: 2025 sağlık turizmi verileri (15 Temmuz 2026)", "url": "https://www.memurlar.net/haber/1172896/turkiye-saglik-turizminde-761-5-milyon-dolar-gelir-elde-etti.html"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "klinikler-icin-sosyal-medya-7-adim-2027",
+  "slaytlar": [
+    {"tip": "kapak", "etiket": "Sektör", "beyaz": "Klinik hesabınız", "yesil": "kurallara uygun mu?", "alt": "Ne serbest, ne yasak, ne paylaşmalı?"},
+    {"tip": "rakam", "rakam": "%71,1", "baslik": "Instagram kullanıyor", "metin": "Hastalarınız orada. YouTube'da oran %77,6. Ama sağlıkta kurallar farklı.", "kaynak": "TÜİK, Türkiye, 16-74 yaş, 2026"},
+    {"tip": "liste", "baslik": "Yurt içinde bunları yapmayın", "maddeler": ["Fiyat ve kampanya duyurmayın", "Hasta teşekkürünü paylaşmayın", "Reklam vermeyin (ilk ay hariç)", "İşlem anını göstermeyin", "İzinsiz mesaj atmayın"]},
+    {"tip": "liste", "baslik": "Öncesi-sonrası için şartlar", "maddeler": ["Hastanın açık rızası", "Aynı ortam ve çekim koşulları", "Tarih bilgisi", "Rötuşsuz görsel", "Okunaklı uyarı metni", "Kapalı etkileşim"]},
+    {"tip": "madde", "no": "01", "baslik": "Hastanın sorusunu cevaplayın", "metin": "Resepsiyonunuzun bir hafta boyunca duyduğu her soru, bir gönderi ya da kısa video olabilir."},
+    {"tip": "madde", "no": "02", "baslik": "Kamerada hekim konuşsun", "metin": "Sağlık bilgisini yalnızca yetkili meslek mensubu verebilir. Tek soru, 30-60 saniye, altyazılı."},
+    {"tip": "liste", "baslik": "Yayından önce 4 soru", "maddeler": ["Fiyat ya da kampanya var mı?", "Sonuç vaadi var mı?", "Hasta görünüyor mu?", "Hekim onayladı mı?"]},
+    {"tip": "cta", "baslik": "7 adımın detayı blogumuzda", "metin": "Yönetmelik kaynaklarıyla:"}
+  ],
+  "instagram": {
+    "aciklama": "Kliniğinizin hesabında bu paylaşımlardan biri varsa dikkat: indirim duyurusu, hasta teşekkürü, sponsorlu reklam. 🩺\n\nKasım 2025'te yenilenen yönetmeliğe göre sağlıkta yurt içine yönelik reklam yasak, bilgilendirme serbest. Öncesi-sonrası görselleri tamamen yasak değil; ama rıza, tarih, aynı çekim koşulları, uyarı metni ve kapalı etkileşim şart.\n\nEn sağlam içerik ise hekimin hasta sorularını cevapladığı kısa videolar.\n\nKaydırın, sınırları ve yayından önce sorulacak 4 soruyu görün. Kaynaklarıyla yazının tamamı blogumuzda: movetosocial.com.tr/blog\n\nGenel bilgilendirmedir, hukuki görüş değildir.\n\nKaydedin, kliniğinizin içerik planını yaparken lazım olacak.",
+    "hashtag": ["#klinik", "#dişkliniği", "#sağlıkiletişimi", "#sosyalmedyayönetimi", "#movetosocial"]
+  },
+  "linkedin": "Bir klinik sosyal medyada indirim duyuramaz, hasta teşekkürünü reklam olarak paylaşamaz. Peki ne paylaşabilir?\n\nSağlık Bakanlığı'nın 12 Kasım 2025'te yayımlanan tanıtım yönetmeliği, yurt içine yönelik paylaşımlar için sınırları şöyle çiziyor:\n\n• Fiyat, indirim, kampanya ve promosyon bilgisi yasak.\n• Ücretli ve sponsorlu tanıtım yasak; sağlık tesisleri için açılıştan sonraki ilk ay istisna.\n• Hasta teşekkür ve memnuniyet ifadeleri reklam amacıyla kullanılamıyor.\n• Öncesi-sonrası görselleri tamamen yasak değil: açık rıza, aynı çekim koşulları, tarih, uyarı metni ve kapalı etkileşim gerekiyor.\n• Sağlık bilgisini yalnızca yetkili sağlık meslek mensupları verebiliyor.\n\nÇıkarım: Reklamın kapalı olduğu yerde bilgi öne çıkıyor. Hekimin hasta sorularını cevapladığı kısa videolar, eksiksiz bir harita kaydı ve yazılı onay düzeni, klinikler için hem en güvenli hem en kalıcı yol.\n\n7 adımlık rehber ve kaynaklar (genel bilgilendirmedir, hukuki görüş değildir):\n{link}\n\n#sağlıkiletişimi #sosyalmedyayönetimi #klinik"
+}
