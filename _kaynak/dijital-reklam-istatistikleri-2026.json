@@ -1,0 +1,71 @@
+{
+  "slug": "dijital-reklam-istatistikleri-2026",
+  "baslik": "Dijital Reklam İstatistikleri 2026: Payı %74'e Çıktı",
+  "aciklama": "Dijital reklam istatistikleri 2026: Türkiye'de medya yatırımının %74,2'si dijitale, bunun %47,1'i sosyal medyaya gidiyor. En büyük format video. RD ve IAB verisi.",
+  "ozet": "Türkiye'nin en kapsamlı reklam verisi olan RD, IAB Türkiye ve MMA Türkiye raporuna göre 2024'te medya yatırımlarının yüzde 74,2'si, yani 158 milyar TL dijitale gitti; dijital yatırım bir yılda yüzde 83 büyüdü. Dijitalin yüzde 35'i video, yüzde 19'u arama reklamına harcandı; yaklaşık yüzde 47'si sosyal medyada, yüzde 79,4'ü mobilde gösterildi. Dünyada da sosyal medya reklamları 2026'da yüzde 21,5 büyüdü.",
+  "kart": "Türkiye'de reklam parasının yüzde 74'ü dijitale gidiyor. RD, IAB Türkiye ve WPP Media verileriyle dijital reklam bütçeleri hangi formata, hangi mecraya akıyor?",
+  "kategori": "Veri",
+  "etiketler": [
+    "dijital reklam",
+    "reklam yatırımları",
+    "sosyal medya reklamı",
+    "video reklam",
+    "dijital pazarlama",
+    "KOBİ",
+    "veri"
+  ],
+  "tarih": "2027-01-01",
+  "kapak": {
+    "beyaz": "Reklam parasının",
+    "yesil": "%74'ü dijitale"
+  },
+  "alt": [
+    "Dijital reklam istatistikleri 2026 blog kapağı, Türkiye'de reklam yatırımının yüzde 74'ü dijitale gidiyor, Move to Social logolu yeşil tasarım",
+    "Türkiye dijital reklam yatırımları, sosyal medya ve video reklam payları 2026 verileri kapak görseli"
+  ],
+  "ilgili": [
+    "pazarlama-butcesi-2026",
+    "influencer-pazarlama-istatistikleri-2026",
+    "video-pazarlama-istatistikleri-2026"
+  ],
+  "cta": {
+    "baslik": "Dijital reklam bütçenizi birlikte planlayalım",
+    "metin": "Bütçenizin hangi kanala, hangi formata gitmesi gerektiğini ve video içeriklerinizi nasıl hazırlayabileceğimizi WhatsApp'tan konuşalım."
+  },
+  "sss": [
+    {
+      "s": "Türkiye'de reklam yatırımlarının yüzde kaçı dijitale gidiyor?",
+      "c": "Deloitte'un RD, IAB Türkiye ve MMA Türkiye için hazırladığı 2024 raporuna göre Türkiye'de medya yatırımlarının yüzde 74,2'si, yani 158,03 milyar TL dijital mecralara harcandı. Televizyonun payı yüzde 18,3, açıkhavanın yüzde 5,1, basının ise yüzde 0,8."
+    },
+    {
+      "s": "Dijital reklam bütçesi en çok hangi formata harcanıyor?",
+      "c": "Aynı rapora göre 2024'te dijital yatırımın yüzde 35'i (55,5 milyar TL) video reklamlara gitti. Görüntülü reklamlar yüzde 30, arama motoru reklamları yüzde 19, ilan siteleri yüzde 7, influencer yatırımları yüzde 4 pay aldı."
+    },
+    {
+      "s": "Sosyal medya reklamlarının payı ne kadar?",
+      "c": "Türkiye'de 2024'te dijital reklam yatırımının yaklaşık yüzde 47,1'i (yaklaşık 74,4 milyar TL) sosyal medyaya harcandı. Dünyada ise WPP Media'nın Aralık 2026 tahminine göre sosyal medya reklamları 2026'da 453,9 milyar dolara ulaştı ve toplam reklam harcamasının yüzde 34,5'ini oluşturdu."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Deloitte / RD, IAB Türkiye, MMA Türkiye — Türkiye'de Tahmini Medya ve Reklam Yatırımları 2024 Raporu (Nisan 2025)",
+      "url": "https://rd.org.tr/Assets/uploads/537051d2-7648-492c-b3d2-967ec20ea917.pdf"
+    },
+    {
+      "ad": "PPC Land — WPP Media This Year Next Year: 2026 küresel reklam geliri 1,31 trilyon dolar (Aralık 2026)",
+      "url": "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/"
+    },
+    {
+      "ad": "exchange4media — WPP Media: Sosyal medya reklamları 453,9 milyar dolar, TV 174,7 milyar dolar (Aralık 2026)",
+      "url": "https://www.exchange4media.com/advertising-news/wpp-tyny-report-global-ad-revenue-to-grow-11-this-year-85-in-2027-161058.html"
+    },
+    {
+      "ad": "Ekonomim — IAB Europe AdEx Benchmark 2025: Türkiye Avrupa'nın en büyük 6 dijital reklam pazarı arasında (Temmuz 2026)",
+      "url": "https://www.ekonomim.com/ekonomi/turkiye-avrupanin-en-buyuk-6-dijital-reklam-pazari-arasinda-haberi-905088"
+    },
+    {
+      "ad": "Strateji ve Bütçe Başkanlığı — 2024 Aralık ayı tüketici fiyat gelişmeleri (TÜİK yıllık TÜFE %44,38)",
+      "url": "https://www.sbb.gov.tr/2024-yili-aralik-ayi-tuketici-ve-uretici-fiyat-gelismeleri/"
+    }
+  ]
+}
